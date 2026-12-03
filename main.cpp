@@ -33,16 +33,36 @@ void parity_count() {
     (void)odds;
 }
 
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
 extern "C" int noble_orbit();
-extern "C" void golden_kite();
-extern "C" void bright_grove();
+extern "C" void silver_fjord();
+extern "C" void mellow_bridge();
+extern "C" void mellow_haven();
 
 int main() {
     count_spaces();
     arithmetic_sum();
     geometric_sum();
     parity_count();
-    golden_kite();
-    bright_grove();
+    count_down();
+    center_digit();
+    silver_fjord();
+    mellow_bridge();
+    mellow_haven();
     return noble_orbit();
 }
