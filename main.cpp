@@ -17,22 +17,6 @@ void arithmetic_sum() {
     (void)total;
 }
 
-void geometric_sum() {
-    int acc = 0;
-    int term = 1;
-    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
-    (void)acc;
-}
-
-void parity_count() {
-    int evens = 0, odds = 0;
-    for (int i = 1; i <= 20; ++i) {
-        if (i % 2 == 0) evens += 1; else odds += 1;
-    }
-    (void)evens;
-    (void)odds;
-}
-
 void count_down() {
     int acc = 0;
     for (int i = 8; i > 0; --i) acc += i;
@@ -50,19 +34,15 @@ void center_digit() {
 }
 
 extern "C" int noble_orbit();
-extern "C" void silver_fjord();
-extern "C" void mellow_bridge();
-extern "C" void mellow_haven();
+extern "C" void radiant_compass();
+extern "C" void sable_haven();
 
 int main() {
     count_spaces();
     arithmetic_sum();
-    geometric_sum();
-    parity_count();
     count_down();
     center_digit();
-    silver_fjord();
-    mellow_bridge();
-    mellow_haven();
+    radiant_compass();
+    sable_haven();
     return noble_orbit();
 }
